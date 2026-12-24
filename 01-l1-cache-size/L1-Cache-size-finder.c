@@ -14,8 +14,8 @@ long read_time(volatile int *p) {
 
 int main()
 {
-	int sizes[] = {16,24,32,40,48,56,64,72};
-	int n_sizes = 8;
+	int sizes[] = {1,8,16,24,32,40,48,56,64,72,80,88,96,104};
+	int n_sizes = 14;
 	for(int i =0; i<n_sizes; i++)
 	{
 		int a_size = sizes[i] * 1024 / sizeof(int) + 1;
